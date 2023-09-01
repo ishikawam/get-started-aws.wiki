@@ -27,4 +27,12 @@ administrator
 
 選択して `Assign users or groups`
 
+## Permission sets
+
+Session duration を設定
+
+## Settings
+
+Maximum session duration を設定
+
 # administrator ユーザーの作成
