@@ -2,6 +2,8 @@
 
 # MFAの設定
 
+https://us-east-1.console.aws.amazon.com/iamv2/home
+
 # 請求コンソールへのアクセス権の付与
 
 初期ではrootアカウントでしかBillingを見れないので、これから作るadministratorでも見れるようにします。
