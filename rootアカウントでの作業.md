@@ -1,10 +1,10 @@
 下記をrootアカウントで作業します。
 
-# MFAの設定
+## MFAの設定
 
 https://us-east-1.console.aws.amazon.com/iamv2/home
 
-# 請求コンソールへのアクセス権の付与
+## 請求コンソールへのアクセス権の付与
 
 初期ではrootアカウントでしかBillingを見れないので、これから作るadministratorでも見れるようにします。
 
@@ -17,22 +17,22 @@ https://console.aws.amazon.com/billing/home?#/account
 `Activate IAM Access`
 にチェック。
 
-# IAM Identity Center で administratorグループの作成
+## IAM Identity Center で administratorグループの作成
 
-## Group を作成
+### Group を作成
 
 administrator
 
-## AWS account を作成
+### AWS account を作成
 
 選択して `Assign users or groups`
 
-## Permission sets
+### Permission sets
 
 Session duration を設定
 
-## Settings
+### Settings
 
 Maximum session duration を設定
 
-# administrator ユーザーの作成
+## administrator ユーザーの作成
