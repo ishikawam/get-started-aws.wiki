@@ -17,6 +17,12 @@ https://console.aws.amazon.com/billing/home?#/account
 
 # IAM Identity Center で administratorグループの作成
 
-https://ap-northeast-1.console.aws.amazon.com/singlesignon/home?region=ap-northeast-1
+## Group を作成
+
+administrator
+
+## AWS account を作成
+
+選択して `Assign users or groups`
 
 # administrator ユーザーの作成
